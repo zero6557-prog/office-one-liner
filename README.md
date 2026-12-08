@@ -1,8 +1,8 @@
 # The Office One-Liner Open
 
-[![make.fun](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/badge)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![rank](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/rank)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![reward](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/reward)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/zero6557-prog/office-one-liner/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/zero6557-prog/office-one-liner/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
 One short joke about office life, written by `main.py` to `/output/entry.txt`
 for the make.fun bounty
